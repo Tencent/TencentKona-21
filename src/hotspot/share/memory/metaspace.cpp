@@ -594,7 +594,6 @@ ReservedSpace Metaspace::reserve_address_space_for_compressed_classes(size_t siz
   // AArch64: Try to align metaspace class space so that we can decode a
   // compressed klass with a single MOVK instruction. We can do this iff the
   // compressed class base is a multiple of 4G.
-
   // Additionally, above 32G, ensure the lower LogKlassAlignmentInBytes bits
   // of the upper 32-bits of the address are zero so we can handle a shift
   // when decoding.

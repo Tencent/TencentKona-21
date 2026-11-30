@@ -25,6 +25,7 @@
 /**
  * @test
  * @summary Divide by zero
+ * @requires os.arch == "loongarch64"
  *
  * @run main/othervm -Xint Test7423
  * @run main/othervm -Xcomp Test7423
