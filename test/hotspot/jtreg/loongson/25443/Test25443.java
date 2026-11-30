@@ -25,6 +25,7 @@
 /**
  * @test
  * @summary test c2 or2s
+ * @requires os.arch == "loongarch64"
  *
  * @run main/othervm -Xcomp -XX:-TieredCompilation Test25443
  */

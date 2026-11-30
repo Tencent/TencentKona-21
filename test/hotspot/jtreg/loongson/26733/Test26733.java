@@ -25,6 +25,7 @@
 /**
  * @test
  * @summary test c2 load float immediate by vldi
+ * @requires os.arch == "loongarch64"
  *
  * @run main/othervm -Xcomp -XX:-TieredCompilation Test26733
  */
